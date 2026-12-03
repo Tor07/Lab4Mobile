@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/homeFragment">
+
+    <action android:id="@+id/action_global_detailFragment" app:destination="@id/detailFragment" />
+
+    <fragment android:id="@+id/homeFragment" android:name="com.tor07.lab4mobile.HomeFragment" android:label="@string/nav_home">
+        <action android:id="@+id/action_home_to_detail" app:destination="@id/detailFragment" />
+    </fragment>
+    <fragment android:id="@+id/categoriesFragment" android:name="com.tor07.lab4mobile.CategoriesFragment" android:label="@string/nav_categories">
+        <action android:id="@+id/action_categories_to_category" app:destination="@id/categoryFragment" />
+    </fragment>
+    <fragment android:id="@+id/favoritesFragment" android:name="com.tor07.lab4mobile.FavoritesFragment" android:label="@string/nav_favorites">
+        <action android:id="@+id/action_favorites_to_detail" app:destination="@id/detailFragment" />
+    </fragment>
+    <fragment android:id="@+id/categoryFragment" android:name="com.tor07.lab4mobile.CategoryFragment" android:label="@string/category_title">
+        <argument android:name="categoryId" app:argType="string" />
+        <action android:id="@+id/action_category_to_detail" app:destination="@id/detailFragment" />
+    </fragment>
+    <fragment android:id="@+id/detailFragment" android:name="com.tor07.lab4mobile.DetailFragment" android:label="@string/detail_title">
+        <argument android:name="placeId" app:argType="string" />
+    </fragment>
+    <fragment android:id="@+id/aboutFragment" android:name="com.tor07.lab4mobile.AboutFragment" android:label="@string/nav_about" />
+    <fragment android:id="@+id/settingsFragment" android:name="com.tor07.lab4mobile.SettingsFragment" android:label="@string/nav_settings" />
+</navigation>
