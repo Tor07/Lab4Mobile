@@ -1,0 +1,4 @@
+<resources>
+    <integer name="recommendation_columns">1</integer>
+    <integer name="category_columns">2</integer>
+</resources>

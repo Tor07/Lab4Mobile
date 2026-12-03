@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:id="@+id/drawer_categories" android:checkableBehavior="single">
+        <item android:id="@+id/drawer_sights" android:icon="@android:drawable/ic_menu_mylocation" android:title="@string/category_sights" />
+        <item android:id="@+id/drawer_nature" android:icon="@android:drawable/ic_menu_compass" android:title="@string/category_nature" />
+        <item android:id="@+id/drawer_culture" android:icon="@android:drawable/ic_menu_gallery" android:title="@string/category_culture" />
+        <item android:id="@+id/drawer_food" android:icon="@android:drawable/ic_menu_crop" android:title="@string/category_food" />
+        <item android:id="@+id/drawer_family" android:icon="@android:drawable/ic_menu_myplaces" android:title="@string/category_family" />
+    </group>
+    <item android:title="@string/nav_information">
+        <menu>
+            <item android:id="@+id/aboutFragment" android:icon="@android:drawable/ic_menu_info_details" android:title="@string/nav_about" />
+            <item android:id="@+id/settingsFragment" android:icon="@android:drawable/ic_menu_preferences" android:title="@string/nav_settings" />
+        </menu>
+    </item>
+</menu>
