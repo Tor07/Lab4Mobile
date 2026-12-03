@@ -9,6 +9,7 @@ import androidx.test.espresso.matcher.ViewMatchers.withText
 import androidx.test.ext.junit.rules.ActivityScenarioRule
 import org.junit.Rule
 import org.junit.Test
+import org.hamcrest.Matchers.allOf
 
 class CityNavigationTest {
     @get:Rule
@@ -26,10 +27,21 @@ class CityNavigationTest {
         onView(withText(R.string.place_arms_museum)).check(matches(isDisplayed()))
     }
 
+
     @Test
     fun categoriesAreReachableFromBottomNavigation() {
-        onView(withId(R.id.categoriesFragment)).perform(click())
-        onView(withText(R.string.categories_intro)).check(matches(isDisplayed()))
-        onView(withText(R.string.category_sights)).check(matches(isDisplayed()))
+        onView(withId(R.id.categoriesFragment))
+            .perform(click())
+
+        onView(withId(R.id.categories_list))
+            .check(matches(isDisplayed()))
+
+        onView(
+            allOf(
+                withId(R.id.category_name),
+                withText(R.string.category_sights)
+            )
+        ).check(matches(isDisplayed()))
     }
+
 }
